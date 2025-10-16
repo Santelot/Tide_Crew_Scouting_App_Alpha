@@ -1,0 +1,171 @@
+/* Base Avatar Styles */
+.vui-avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  font-weight: 700;
+  color: #ffffff;
+  vertical-align: middle;
+  user-select: none;
+}
+
+.vui-avatar-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  text-align: center;
+  color: transparent;
+}
+
+.vui-avatar-initials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+/* Size Variants */
+.vui-avatar-xs {
+  width: 24px;
+  height: 24px;
+  font-size: 0.625rem;
+}
+
+.vui-avatar-sm {
+  width: 36px;
+  height: 36px;
+  font-size: 0.75rem;
+}
+
+.vui-avatar-md {
+  width: 48px;
+  height: 48px;
+  font-size: 0.875rem;
+}
+
+.vui-avatar-lg {
+  width: 58px;
+  height: 58px;
+  font-size: 0.875rem;
+}
+
+.vui-avatar-xl {
+  width: 74px;
+  height: 74px;
+  font-size: 1rem;
+}
+
+.vui-avatar-xxl {
+  width: 110px;
+  height: 110px;
+  font-size: 1rem;
+}
+
+/* Variant Styles */
+.vui-avatar-variant-circular {
+  border-radius: 50%;
+}
+
+.vui-avatar-variant-rounded {
+  border-radius: 12px;
+}
+
+.vui-avatar-variant-square {
+  border-radius: 0;
+}
+
+/* Background Color Variants - Vision UI Theme */
+.vui-avatar-transparent {
+  background: transparent;
+}
+
+.vui-avatar-primary {
+  background: linear-gradient(127.09deg, rgba(67, 24, 255, 0.94) 19.41%, rgba(67, 24, 255, 0.8) 76.65%);
+}
+
+.vui-avatar-secondary {
+  background: linear-gradient(127.09deg, rgba(15, 21, 53, 0.94) 19.41%, rgba(15, 21, 53, 0.8) 76.65%);
+}
+
+.vui-avatar-info {
+  background: linear-gradient(127.09deg, rgba(0, 117, 255, 0.94) 19.41%, rgba(0, 117, 255, 0.8) 76.65%);
+}
+
+.vui-avatar-success {
+  background: linear-gradient(127.09deg, rgba(1, 181, 116, 0.94) 19.41%, rgba(1, 181, 116, 0.8) 76.65%);
+}
+
+.vui-avatar-warning {
+  background: linear-gradient(127.09deg, rgba(255, 181, 71, 0.94) 19.41%, rgba(255, 181, 71, 0.8) 76.65%);
+}
+
+.vui-avatar-error {
+  background: linear-gradient(127.09deg, rgba(227, 26, 26, 0.94) 19.41%, rgba(227, 26, 26, 0.8) 76.65%);
+}
+
+.vui-avatar-light {
+  background: linear-gradient(127.09deg, rgba(233, 236, 239, 0.94) 19.41%, rgba(233, 236, 239, 0.8) 76.65%);
+  color: #344767;
+}
+
+.vui-avatar-dark {
+  background: linear-gradient(127.09deg, rgba(52, 71, 103, 0.94) 19.41%, rgba(18, 18, 65, 0.8) 76.65%);
+}
+
+/* Shadow Variants */
+.vui-avatar-shadow-none {
+  box-shadow: none;
+}
+
+.vui-avatar-shadow-xs {
+  box-shadow: 0 2px 9px -5px rgba(0, 0, 0, 0.15);
+}
+
+.vui-avatar-shadow-sm {
+  box-shadow: 0 5px 10px 0 rgba(0, 0, 0, 0.12);
+}
+
+.vui-avatar-shadow-md {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.12), 0 2px 4px -1px rgba(0, 0, 0, 0.07);
+}
+
+.vui-avatar-shadow-lg {
+  box-shadow: 0 8px 26px -4px rgba(0, 0, 0, 0.15), 0 8px 9px -5px rgba(0, 0, 0, 0.06);
+}
+
+.vui-avatar-shadow-xl {
+  box-shadow: 0 23px 45px -11px rgba(0, 0, 0, 0.25);
+}
+
+.vui-avatar-shadow-xxl {
+  box-shadow: 0 20px 27px 0 rgba(0, 0, 0, 0.05);
+}
+
+.vui-avatar-shadow-inset {
+  box-shadow: inset 0 1px 2px 0 rgba(0, 0, 0, 0.075);
+}
+
+/* Hover effect for avatars with images */
+.vui-avatar:hover {
+  z-index: 10;
+  transform: scale(1.05);
+  transition: all 0.2s ease-in-out;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .vui-avatar-xxl {
+    width: 90px;
+    height: 90px;
+    font-size: 0.875rem;
+  }
+
+  .vui-avatar-xl {
+    width: 64px;
+    height: 64px;
+    font-size: 0.875rem;
+  }
+}

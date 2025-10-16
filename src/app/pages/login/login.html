@@ -1,0 +1,57 @@
+<!-- src/app/pages/login/login.component.html -->
+
+<div class="login-page-container">
+  <div class="content-wrapper">
+    
+    <header class="header-content">
+      <img src="/assets/images/logo-ai.png" alt="Logo" class="logo" />
+      <h1 class="main-title">¡Bienvenido!</h1>
+      <p class="main-description">
+        Te damos la bienvenida a tu Centro de Aprendizaje Aumentado.
+      </p>
+    </header>
+
+    <main class="form-container">
+      <form [formGroup]="loginForm" (ngSubmit)="handleSignIn()" class="login-form">
+        <h2 class="form-title">Iniciar Sesión</h2>
+
+        <!-- User Field -->
+        <div class="form-field">
+          <label class="form-label">Usuario</label>
+          <div class="input-border-glow">
+            <input matInput formControlName="usuario" placeholder="admin@gmail.com" type="text" class="custom-input" />
+          </div>
+        </div>
+
+        <!-- Password Field -->
+        <div class="form-field">
+          <label class="form-label">Contraseña</label>
+          <div class="input-border-glow">
+            <div class="password-wrapper">
+              <input matInput formControlName="password" placeholder="•••••" type="password" class="custom-input" />
+              <!-- Placeholder for the eye icon if needed in the future -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Remember Me Switch -->
+        <div class="remember-me-field">
+          <mat-slide-toggle formControlName="rememberMe" class="custom-slide-toggle"></mat-slide-toggle>
+          <span class="remember-me-label">Recuérdame</span>
+        </div>
+
+        <!-- Submit Button -->
+        <div class="button-field">
+          <button mat-raised-button type="submit" [disabled]="loading" class="submit-button">
+            @if (!loading) {
+              <span>INGRESAR</span>
+            } @else {
+              <mat-progress-spinner mode="indeterminate" [diameter]="24"></mat-progress-spinner>
+            }
+          </button>
+        </div>
+      </form>
+    </main>
+
+  </div>
+</div>

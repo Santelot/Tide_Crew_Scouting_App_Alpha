@@ -1,0 +1,83 @@
+<!-- Navbar (visibilidad controlada por un Input) -->
+@if (showNavbar) {
+  <!--<app-dashboard-navbar></app-dashboard-navbar>-->
+}
+
+<!-- Pantalla de carga -->
+@if (loading) {
+  <div class="loading-container">
+    <mat-progress-spinner color="primary" mode="indeterminate"></mat-progress-spinner>
+  </div>
+}
+
+<!-- Contenido principal del Dashboard -->
+@if (!loading && dashboardData) {
+  <div class="dashboard-container">
+    <div class="main-grid">
+      <!-- === COLUMNA IZQUIERDA === -->
+      <div class="left-column">
+        <div class="welcome-header">
+          <h2>¡Qué bueno verte, {{ dashboardData.nombre || '...' }}!</h2>
+          <span>Este es tu centro de misiones.</span>
+        </div>
+
+        <!-- Card Mon-e -->
+        <mat-card class="info-card mon-e-card">
+          <div class="card-content-row">
+            <h5>Mon-e</h5>
+            <div class="text-right">
+              <h4>${{ dashboardData.monedas | number }}</h4>
+              <span class="text-success">+{{ dashboardData.gananciaSemanal | number }} esta semana</span>
+            </div>
+          </div>
+        </mat-card>
+
+        <!-- Grid para perfiles -->
+        <div class="profile-grid">
+          <mat-card class="profile-card" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('/assets/images/piloto-bg.jpg');">
+            <span>Estilo de Aprendizaje</span>
+            @if (isProfileIncomplete(dashboardData.estiloAprendizaje)) {
+              <button mat-flat-button class="discover-btn" (click)="handleDiscoverProfile()">
+                Descúbrelo
+              </button>
+            } @else {
+              <h4>{{ dashboardData.estiloAprendizaje }}</h4>
+            }
+          </mat-card>
+
+          <mat-card class="profile-card" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('/assets/images/socializador-bg.jpg');">
+            <span>Tipo de Jugador</span>
+            @if (isProfileIncomplete(dashboardData.tipoJugador)) {
+                <h4>Nada que ver aquí...</h4>
+            } @else {
+              <h4>{{ dashboardData.tipoJugador }}</h4>
+            }
+          </mat-card>
+        </div>
+
+        <!-- Card Misión de Hoy -->
+        <mat-card class="info-card mission-card">
+          <h5>Misión de Hoy</h5>
+          @if (dashboardData.misionHoy) {
+            <p>{{ dashboardData.misionHoy.codigo }} — {{ dashboardData.misionHoy.titulo }}</p>
+          } @else {
+            <p>En espera de tu siguiente Misión...</p>
+          }
+        </mat-card>
+      </div>
+
+      <!-- === COLUMNA DERECHA === -->
+      <div class="right-column">
+        <div class="globe-container">
+          <div #globeViz class="globe-canvas"></div>
+          <div class="globe-content">
+            <img src="/assets/images/logo-ai.png" alt="IA Logo" class="ai-logo" width="300" height="150" priority />
+            <button mat-flat-button class="mission-cta-btn" [disabled]="!dashboardData.misionHoy" (click)="handleGoToMission()">
+              Ir a la Misión →
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+}

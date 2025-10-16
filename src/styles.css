@@ -1,0 +1,21 @@
+/* src/styles.css */
+
+@import '@angular/material/prebuilt-themes/indigo-pink.css';
+html, body { height: 100%; }
+body { margin: 0; background: #0f1436; }
+
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Plus Jakarta Display', 'Roboto', sans-serif;
+}
+
+body {
+  background: url('/assets/images/body-background.png'); /* Asegúrate de tener esta imagen en la ruta especificada */
+  background-color: #030c1d !important;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}

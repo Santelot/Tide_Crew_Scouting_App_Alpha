@@ -1,0 +1,12 @@
+<div [class]="getAvatarClasses()">
+  <img 
+    *ngIf="src && !showInitials" 
+    [src]="src" 
+    [alt]="alt"
+    (error)="onImageError()"
+    class="vui-avatar-image"
+  />
+  <span *ngIf="showInitials || !src" class="vui-avatar-initials">
+    {{ initials }}
+  </span>
+</div>

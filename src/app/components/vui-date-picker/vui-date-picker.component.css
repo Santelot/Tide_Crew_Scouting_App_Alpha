@@ -1,0 +1,141 @@
+:host {
+  display: block;
+  width: 100%;
+}
+
+::ng-deep .vui-date-picker {
+  width: 100%;
+}
+
+::ng-deep .vui-date-picker .p-datepicker-input {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border: 0.5px solid rgba(128, 128, 128, 0.4) !important;
+  border-radius: 12px !important;
+  color: #fff !important;
+  padding: 10px 14px !important;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+::ng-deep .vui-date-picker .p-datepicker-input::placeholder {
+  color: rgba(255, 255, 255, 0.6) !important;
+  font-size: 12px;
+}
+
+::ng-deep .vui-date-picker .p-datepicker-input:focus {
+  border-color: #0075ff !important;
+  box-shadow: 0 0 0 1px #0075ff !important;
+  outline: none;
+}
+
+::ng-deep .vui-date-picker .p-datepicker-input:disabled {
+  background: rgba(128, 128, 128, 0.3) !important;
+  cursor: not-allowed;
+}
+
+/* Calendar Panel Styles */
+::ng-deep .p-datepicker {
+  background: linear-gradient(127.09deg, rgba(6, 11, 40, 0.94) 19.41%, rgba(10, 14, 35, 0.8) 76.65%) !important;
+  backdrop-filter: blur(120px);
+  border: 0.5px solid rgba(128, 128, 128, 0.4) !important;
+  border-radius: 16px !important;
+  padding: 16px;
+}
+
+::ng-deep .p-datepicker .p-datepicker-header {
+  background: transparent !important;
+  border: none !important;
+  padding: 8px 0 16px 0;
+}
+
+::ng-deep .p-datepicker .p-datepicker-title {
+  color: #fff !important;
+  font-weight: 600;
+}
+
+::ng-deep .p-datepicker .p-datepicker-prev,
+::ng-deep .p-datepicker .p-datepicker-next {
+  color: #fff !important;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+::ng-deep .p-datepicker .p-datepicker-prev:hover,
+::ng-deep .p-datepicker .p-datepicker-next:hover {
+  background: rgba(255, 255, 255, 0.1) !important;
+  color: #0075ff !important;
+}
+
+::ng-deep .p-datepicker table th {
+  color: rgba(255, 255, 255, 0.6) !important;
+  font-weight: 500;
+  font-size: 12px;
+  padding: 8px;
+}
+
+::ng-deep .p-datepicker table td {
+  padding: 4px;
+}
+
+::ng-deep .p-datepicker table td > span {
+  color: #fff !important;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+::ng-deep .p-datepicker table td > span:hover {
+  background: rgba(0, 117, 255, 0.2) !important;
+}
+
+::ng-deep .p-datepicker table td > span.p-datepicker-today {
+  background: rgba(0, 117, 255, 0.15) !important;
+  border: 1px solid #0075ff;
+}
+
+::ng-deep .p-datepicker table td.p-datepicker-today > span {
+  color: #0075ff !important;
+  font-weight: 600;
+}
+
+::ng-deep .p-datepicker table td > span.p-datepicker-selected {
+  background: #0075ff !important;
+  color: #fff !important;
+  font-weight: 600;
+}
+
+::ng-deep .p-datepicker table td > span.p-datepicker-other-month {
+  color: rgba(255, 255, 255, 0.3) !important;
+}
+
+::ng-deep .p-datepicker .p-buttonset button {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(128, 128, 128, 0.4);
+  color: #fff;
+  border-radius: 8px;
+  padding: 8px 16px;
+  transition: all 0.2s ease;
+}
+
+::ng-deep .p-datepicker .p-buttonset button:hover {
+  background: rgba(0, 117, 255, 0.2);
+  border-color: #0075ff;
+}
+
+/* Icon Button Styles */
+::ng-deep .vui-date-picker .p-datepicker-button {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border: 0.5px solid rgba(128, 128, 128, 0.4) !important;
+  border-radius: 12px !important;
+  color: #fff !important;
+  transition: all 0.3s ease;
+}
+
+::ng-deep .vui-date-picker .p-datepicker-button:hover {
+  background: rgba(0, 117, 255, 0.2) !important;
+  border-color: #0075ff !important;
+}

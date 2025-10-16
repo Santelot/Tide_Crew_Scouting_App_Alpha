@@ -1,0 +1,23 @@
+<ng-container [ngSwitch]="component">
+  <div *ngSwitchCase="'div'" [class]="getBoxClasses()">
+    <ng-content></ng-content>
+  </div>
+  <span *ngSwitchCase="'span'" [class]="getBoxClasses()">
+    <ng-content></ng-content>
+  </span>
+  <section *ngSwitchCase="'section'" [class]="getBoxClasses()">
+    <ng-content></ng-content>
+  </section>
+  <article *ngSwitchCase="'article'" [class]="getBoxClasses()">
+    <ng-content></ng-content>
+  </article>
+  <ul *ngSwitchCase="'ul'" [class]="getBoxClasses()">
+    <ng-content></ng-content>
+  </ul>
+  <li *ngSwitchCase="'li'" [class]="getBoxClasses()">
+    <ng-content></ng-content>
+  </li>
+  <div *ngSwitchDefault [class]="getBoxClasses()">
+    <ng-content></ng-content>
+  </div>
+</ng-container>

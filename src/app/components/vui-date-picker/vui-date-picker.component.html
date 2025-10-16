@@ -1,0 +1,17 @@
+<p-datepicker
+  [(ngModel)]="value"
+  [placeholder]="placeholder"
+  [dateFormat]="dateFormat"
+  [showTime]="showTime"
+  [showIcon]="showIcon"
+  [disabled]="disabled"
+  [minDate]="minDate"
+  [maxDate]="maxDate"
+  [selectionMode]="selectionMode"
+  [inline]="inline"
+  [showButtonBar]="showButtonBar"
+  [iconDisplay]="iconDisplay"
+  (onSelect)="onDateSelect($event)"
+  (ngModelChange)="onValueChange($event)"
+  styleClass="vui-date-picker"
+/>

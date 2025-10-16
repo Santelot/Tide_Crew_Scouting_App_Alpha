@@ -1,0 +1,15 @@
+<div *ngIf="visible" 
+     [class]="getAlertClasses()" 
+     [@fadeInOut]
+     role="alert">
+  <div class="vui-alert-content">
+    <ng-content></ng-content>
+  </div>
+  <button *ngIf="dismissible" 
+          class="vui-alert-close" 
+          (click)="handleDismiss()"
+          type="button"
+          aria-label="Close">
+    &times;
+  </button>
+</div>

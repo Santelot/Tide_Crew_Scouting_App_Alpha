@@ -1,0 +1,210 @@
+/* src/app/pages/login/login.css */
+
+:host {
+  display: block;
+}
+
+.login-page-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 100vh;
+  padding: 20px;
+  background: #0b0f2e url('/assets/images/background-basic-auth.png') no-repeat center center;
+  background-size: cover;
+  font-family: "Plus Jakarta Display", "Helvetica", "Arial", sans-serif;
+  box-sizing: border-box;
+}
+
+.content-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 420px;
+}
+
+/* --- Header --- */
+.header-content {
+  color: #ffffff;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.logo {
+  width: 130px;
+  margin-bottom: 20px;
+}
+
+.main-title {
+  font-size: 42px;
+  font-weight: 700;
+  margin: 0 0 10px;
+  letter-spacing: 1px;
+}
+
+.main-description {
+  font-size: 16px;
+  font-weight: 400;
+  color: #a0aec0; /* A slightly softer white for the description */
+}
+
+/* --- Form --- */
+.form-container {
+  width: 100%;
+}
+
+.login-form {
+  background-color: #1a1f37; /* Dark form background */
+  padding: 40px 35px;
+  border-radius: 24px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.form-title {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 600;
+  text-align: center;
+  margin: 0 0 30px;
+}
+
+/* --- Fields and Labels --- */
+.form-field {
+  margin-bottom: 24px;
+}
+
+.form-label {
+  display: block;
+  color: #a0aec0;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+/* Creates the glowing border effect */
+.input-border-glow {
+  border-radius: 12px;
+  padding: 1px;
+  background: linear-gradient(120deg, rgba(100, 116, 139, 0.5), rgba(100, 116, 139, 0.2));
+  transition: all 0.2s ease-in-out;
+}
+
+.input-border-glow:focus-within {
+  background: linear-gradient(120deg, #3B82F6, #818CF8);
+}
+
+.custom-input {
+  width: 100%;
+  padding: 12px 16px;
+  background-color: #E2E8F0; /* Light background for input */
+  border: none;
+  border-radius: 11px;
+  color: #1a202c;
+  font-size: 16px;
+  font-weight: 500;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.custom-input::placeholder {
+  color: #94a3b8;
+  font-weight: 400;
+}
+
+.password-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* --- Remember Me Custom Toggle --- */
+.remember-me-field {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.remember-me-label {
+  margin-left: 12px;
+  color: #a0aec0;
+  font-size: 14px;
+}
+
+/* This is where we override the default Angular Material toggle */
+.custom-slide-toggle.mat-mdc-slide-toggle {
+  height: 24px;
+  width: 44px;
+}
+
+.custom-slide-toggle .mdc-switch {
+  padding: 0;
+}
+
+/* Track of the switch */
+.custom-slide-toggle .mdc-switch__track {
+  height: 24px;
+  width: 44px;
+  background-color: #4a5568;
+  border-radius: 12px;
+  opacity: 1;
+}
+
+/* Thumb (the circle) of the switch */
+.custom-slide-toggle .mdc-switch__handle {
+  width: 18px;
+  height: 18px;
+  top: 3px;
+  left: 3px;
+  background-color: #ffffff;
+  box-shadow: none;
+}
+
+/* Styles when checked */
+.custom-slide-toggle .mdc-switch--selected .mdc-switch__track {
+  background-color: #3B82F6; /* Active color */
+}
+
+.custom-slide-toggle .mdc-switch--selected .mdc-switch__handle {
+  transform: translateX(20px) !important;
+}
+
+/* Remove the ripple effect on click */
+.custom-slide-toggle .mdc-switch__ripple {
+  display: none;
+}
+
+
+/* --- Submit Button --- */
+.button-field {
+  margin-top: 30px;
+}
+
+.submit-button {
+  width: 100%;
+  background-color: #ffffff;
+  color: #1a1f37;
+  border-radius: 999px; /* Pill shape */
+  font-size: 14px;
+  font-weight: 700;
+  padding: 14px 0;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.submit-button:hover:not(:disabled) {
+  transform: scale(1.02);
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.1);
+}
+
+.submit-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.submit-button mat-progress-spinner {
+  margin: 0 auto;
+}

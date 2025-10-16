@@ -1,0 +1,177 @@
+/* Container Styles */
+.vui-badge-dot-container {
+  display: inline-flex;
+  align-items: center;
+  line-height: 0;
+}
+
+/* Dot Base Styles */
+.vui-badge-dot {
+  display: inline-block;
+  border-radius: 50%;
+  margin-right: 8px;
+  flex-shrink: 0;
+}
+
+/* Text Styles */
+.vui-badge-dot-text {
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+/* Size Variants for Container */
+.vui-badge-dot-size-xs {
+  padding: 0.45em 0.775em;
+}
+
+.vui-badge-dot-size-sm {
+  padding: 0.45em 0.775em;
+}
+
+.vui-badge-dot-size-md {
+  padding: 0.65em 1em;
+}
+
+.vui-badge-dot-size-lg {
+  padding: 0.85em 1.375em;
+}
+
+/* Dot Size Variants */
+.vui-badge-dot-dot-size-xs {
+  width: 0.375rem;
+  height: 0.375rem;
+}
+
+.vui-badge-dot-dot-size-sm {
+  width: 0.5rem;
+  height: 0.5rem;
+}
+
+.vui-badge-dot-dot-size-md {
+  width: 0.5rem;
+  height: 0.5rem;
+}
+
+.vui-badge-dot-dot-size-lg {
+  width: 0.625rem;
+  height: 0.625rem;
+}
+
+/* Font Size by Badge Size */
+.vui-badge-dot-size-xs .vui-badge-dot-text {
+  font-size: 0.75rem;
+}
+
+.vui-badge-dot-size-sm .vui-badge-dot-text {
+  font-size: 0.75rem;
+}
+
+.vui-badge-dot-size-md .vui-badge-dot-text {
+  font-size: 0.875rem;
+}
+
+.vui-badge-dot-size-lg .vui-badge-dot-text {
+  font-size: 0.875rem;
+}
+
+/* Font Weight Variants */
+.vui-badge-dot-weight-light {
+  font-weight: 300;
+}
+
+.vui-badge-dot-weight-regular {
+  font-weight: 400;
+}
+
+.vui-badge-dot-weight-medium {
+  font-weight: 500;
+}
+
+.vui-badge-dot-weight-bold {
+  font-weight: 700;
+}
+
+/* COLOR VARIANTS - CONTAINED */
+.vui-badge-dot-contained.vui-badge-dot-color-primary {
+  background: #4318ff;
+}
+
+.vui-badge-dot-contained.vui-badge-dot-color-secondary {
+  background: #0f1535;
+}
+
+.vui-badge-dot-contained.vui-badge-dot-color-info {
+  background: #0075ff;
+}
+
+.vui-badge-dot-contained.vui-badge-dot-color-success {
+  background: #01b574;
+}
+
+.vui-badge-dot-contained.vui-badge-dot-color-white {
+  background: #ffffff;
+}
+
+.vui-badge-dot-contained.vui-badge-dot-color-warning {
+  background: #ffb547;
+}
+
+.vui-badge-dot-contained.vui-badge-dot-color-error {
+  background: #e31a1a;
+}
+
+.vui-badge-dot-contained.vui-badge-dot-color-light {
+  background: #e9ecef;
+}
+
+.vui-badge-dot-contained.vui-badge-dot-color-dark {
+  background: #344767;
+}
+
+/* COLOR VARIANTS - GRADIENT */
+.vui-badge-dot-gradient.vui-badge-dot-color-primary {
+  background: linear-gradient(127.09deg, #7928ca 19.41%, #d6006c 76.65%);
+}
+
+.vui-badge-dot-gradient.vui-badge-dot-color-secondary {
+  background: linear-gradient(127.09deg, #627594 19.41%, #8ca1cb 76.65%);
+}
+
+.vui-badge-dot-gradient.vui-badge-dot-color-info {
+  background: linear-gradient(127.09deg, #0075ff 19.41%, #21d4fd 76.65%);
+}
+
+.vui-badge-dot-gradient.vui-badge-dot-color-success {
+  background: linear-gradient(127.09deg, #01b574 19.41%, #c9fbd5 76.65%);
+}
+
+.vui-badge-dot-gradient.vui-badge-dot-color-white {
+  background: linear-gradient(127.09deg, #ffffff 19.41%, #e2e8f0 76.65%);
+}
+
+.vui-badge-dot-gradient.vui-badge-dot-color-warning {
+  background: linear-gradient(127.09deg, #f53939 19.41%, #fbcf33 76.65%);
+}
+
+.vui-badge-dot-gradient.vui-badge-dot-color-error {
+  background: linear-gradient(127.09deg, #f53c2b 19.41%, #f53c2b 76.65%);
+}
+
+.vui-badge-dot-gradient.vui-badge-dot-color-light {
+  background: linear-gradient(127.09deg, #ced4da 19.41%, #ebeff4 76.65%);
+}
+
+.vui-badge-dot-gradient.vui-badge-dot-color-dark {
+  background: linear-gradient(127.09deg, #141727 19.41%, #3a416f 76.65%);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .vui-badge-dot-size-lg {
+    padding: 0.65em 1.1em;
+  }
+
+  .vui-badge-dot-size-lg .vui-badge-dot-text {
+    font-size: 0.8rem;
+  }
+}
